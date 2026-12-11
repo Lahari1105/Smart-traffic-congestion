@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional large artifacts / temporary files
+dataset/*.zip
+dataset/*.gz
+*.log
